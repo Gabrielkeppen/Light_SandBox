@@ -16,6 +16,8 @@ Motores gráficos usam vetores, matrizes e produtos escalares o tempo todo, mas 
 
 ![Visão geral do sandbox](docs/img/04_play_visao_geral.png)
 
+**Vídeo de demonstração** (cerca de 1 minuto): [`docs/video/demonstracao_light_sandbox.mp4`](docs/video/demonstracao_light_sandbox.mp4)
+
 ## Como executar
 
 1. Instale a **Unreal Engine 5.8** e o **Git LFS**.
