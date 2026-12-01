@@ -3,6 +3,14 @@
 Projeto A3 da disciplina **Computação Gráfica e Realidade Virtual**, curso de Ciência da Computação (UniCuritiba).
 Professor: Rubem Matimoto Koide.
 
+> [!IMPORTANT]
+> **Não use o botão "Download ZIP"**: ele não traz os arquivos da Unreal (guardados no Git LFS), e o mapa não abre. Instale o [Git](https://git-scm.com/downloads), que no Windows já inclui o Git LFS, e rode:
+>
+> ```
+> git lfs install
+> git clone https://github.com/Gabrielkeppen/Light_SandBox.git
+> ```
+
 ## Integrantes
 
 | Integrante | RA |
