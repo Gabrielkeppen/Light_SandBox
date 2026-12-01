@@ -16,7 +16,7 @@ Motores gráficos usam vetores, matrizes e produtos escalares o tempo todo, mas 
 
 ![Visão geral do sandbox](docs/img/04_play_visao_geral.png)
 
-**Vídeo de demonstração** (cerca de 1 minuto): [`docs/video/demonstracao_light_sandbox.mp4`](docs/video/demonstracao_light_sandbox.mp4)
+**Vídeo de demonstração** (cerca de 1 minuto): [assista no YouTube](https://youtu.be/XhOAgWfr2Nk). O arquivo original está em [`docs/video/demonstracao_light_sandbox.mp4`](docs/video/demonstracao_light_sandbox.mp4)
 
 ## Como executar
 
